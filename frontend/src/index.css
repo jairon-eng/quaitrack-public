@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Sans:wght@400;500;600;700;800&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0f1a14;
+    color: #8aab93;
+    font-family: 'DM Sans', sans-serif;
+    overflow: hidden;
+  }
+  ::-webkit-scrollbar { width: 3px; height: 3px; }
+  ::-webkit-scrollbar-track { background: #162010; }
+  ::-webkit-scrollbar-thumb { background: #1f3020; border-radius: 2px; }
+}
+
+@layer components {
+  .qt-card {
+    @apply bg-[#162010] border border-[#1f3020] rounded-lg;
+  }
+  .qt-btn {
+    @apply font-['Barlow_Condensed'] font-bold uppercase tracking-wider text-xs
+           px-3 py-2 rounded border border-[#1f3020] bg-[#162010]
+           text-slate-400 hover:text-white hover:border-[#1a7a4a]
+           transition-colors cursor-pointer;
+  }
+  .qt-btn-primary {
+    @apply qt-btn bg-[#1a7a4a] border-[#1a7a4a] text-white hover:bg-[#21a05e];
+  }
+  .qt-btn-danger {
+    @apply qt-btn bg-red-600 border-red-600 text-white hover:bg-red-500;
+  }
+  .qt-btn-success {
+    @apply qt-btn bg-emerald-600/20 border-emerald-500 text-emerald-400 hover:bg-emerald-600/30;
+  }
+  .qt-label {
+    @apply text-[8px] text-[#8aab93] uppercase tracking-widest mb-1 block;
+  }
+  .qt-input {
+    @apply w-full px-3 py-2 bg-[#0f1a14] border border-[#1f3020] rounded
+           text-[#f0faf4] font-['Barlow_Condensed'] text-base font-bold
+           outline-none focus:border-[#1a7a4a] transition-colors;
+  }
+  .mono {
+    font-family: 'Share Tech Mono', monospace;
+  }
+  .condensed {
+    font-family: 'Barlow Condensed', sans-serif;
+  }
+}

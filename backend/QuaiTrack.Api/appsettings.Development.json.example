@@ -1,0 +1,10 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=quaitrack;Username=quaitrack_dev;Password=change_me_local"
+  },
+  "Jwt": {
+    "Key": "REMPLACER_PAR_UNE_CLE_ALEATOIRE_DE_32_CARACTERES_MINIMUM",
+    "Issuer": "quaitrack",
+    "Audience": "quaitrack"
+  }
+}
